@@ -48,4 +48,3 @@ Comprehensive distributed networking lab designed and validated in **CORE (Commo
 - [`TPE-Parte4-DRD.xml`](./TPE-Parte4-DRD.xml) — Final extended CORE topology adding the ADSL WAN path, `sit1` IPv6-in-IPv4 tunnel, PBR tables, `fwmark` mangling, and DNS filtering (`Part 4`).
 - [`configurar_tpe.bash`](./configurar_tpe.bash) — Automated Bash/vtysh/`iproute2`/`iptables` configuration script applied across running CORE router namespaces.
 - [`capturas_tpe.bash`](./capturas_tpe.bash) — Automated verification script capturing BGP summaries, FIB routing tables, `ip rule` selectors, and `ping`/`traceroute` outputs across nodes.
-- [`machete-defensa-drd.txt`](./machete-defensa-drd.txt) — Defense reference cheat-sheet summarizing AD values, Quagga daemon behavior, `sit` tunnel mechanics, RPDB/fwmark flow, and `unreachable` vs `blackhole`.
